@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayman Sport Settat - Boutique de Sport en Ligne</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#0ea5e9',
+                        accent: '#06b6d4',
+                        neutral: '#191d24',
+                        'base-100': '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-slider {
+            height: 500px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1549476464-37392f717541?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .category-card {
+            transition: all 0.3s ease;
+        }
+        .category-card:hover {
+            transform: scale(1.05);
+        }
+        .arabic-text {
+            font-size: 0.9rem;
+            direction: rtl;
+            text-align: right;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="navbar">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
+                        </div>
+                        <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                            <li><a href="#home">Accueil</a></li>
+                            <li><a href="#shop">Boutique</a></li>
+                            <li><a href="#about">À Propos</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <a href="#home" class="btn btn-ghost text-xl font-bold text-primary">
+                        <i class="fas fa-dumbbell mr-2"></i>Ayman Sport
+                    </a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1">
+                        <li><a href="#home" class="font-medium">Accueil</a></li>
+                        <li><a href="#shop" class="font-medium">Boutique</a></li>
+                        <li><a href="#about" class="font-medium">À Propos</a></li>
+                        <li><a href="#contact" class="font-medium">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="navbar-end">
+                    <div class="form-control mr-2 hidden md:block">
+                        <input type="text" placeholder="Rechercher..." class="input input-bordered w-24 md:w-auto" />
+                    </div>
+                    <button class="btn btn-ghost btn-circle">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="btn btn-ghost btn-circle">
+                        <div class="indicator">
+                            <i class="fas fa-shopping-cart text-xl"></i>
+                            <span class="badge badge-sm indicator-item">3</span>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-slider flex items-center justify-center text-center text-white">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Performance et Style avec Ayman Sport</h1>
+            <p class="text-xl mb-8">Découvrez notre nouvelle collection de vêtements et équipements sportifs</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <button class="btn btn-primary btn-lg">Découvrir la collection</button>
+                <button class="btn btn-secondary btn-lg">Meilleures ventes</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catégories Vedettes -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Catégories Vedettes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="category-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-48 bg-blue-100 flex items-center justify-center">
+                        <i class="fas fa-tshirt text-6xl text-primary"></i>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2">Vêtements Hommes</h3>
+                        <p class="text-gray-600 mb-4">Collection complète pour les athlètes</p>
+                        <a href="#shop" class="btn btn-primary">Explorer</a>
+                    </div>
+                </div>
+                <div class="category-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-48 bg-pink-100 flex items-center justify-center">
+                        <i class="fas fa-female text-6xl text-secondary"></i>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2">Vêtements Femmes</h3>
+                        <p class="text-gray-600 mb-4">Style et confort pour toutes vos activités</p>
+                        <a href="#shop" class="btn btn-primary">Explorer</a>
+                    </div>
+                </div>
+                <div class="category-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-48 bg-gray-100 flex items-center justify-center">
+                        <i class="fas fa-running text-6xl text-accent"></i>
+                    </div>
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold mb-2">Équipements & Accessoires</h3>
+                        <p class="text-gray-600 mb-4">Tout le matériel pour votre entraînement</p>
+                        <a href="#shop" class="btn btn-primary">Explorer</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meilleures Ventes -->
+    <section id="shop" class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-3xl font-bold">Meilleures Ventes</h2>
+                <a href="#shop" class="text-primary font-medium">Voir tout <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Produit 1 -->
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-64 bg-gray-200 relative">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Maillot de sport" class="w-full h-full object-cover">
+                        <span class="absolute top-2 right-2 bg-red-500 text-white text-xs font-bold px-2 py-1 rounded">-20%</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg">Maillot de sport respirant</h3>
+                        <div class="flex items-center mt-1">
+                            <div class="rating rating-sm">
+                                <input type="radio" name="rating-1" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-1" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-1" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-1" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-1" class="mask mask-star-2 bg-orange-400" />
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(12)</span>
+                        </div>
+                        <div class="mt-2 flex justify-between items-center">
+                            <span class="font-bold text-lg">299 DH</span>
+                            <span class="text-gray-500 line-through text-sm">375 DH</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-full mt-3">Ajouter au panier</button>
+                    </div>
+                </div>
+                
+                <!-- Produit 2 -->
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-64 bg-gray-200 relative">
+                        <img src="https://images.unsplash.com/photo-1545745541-4097b77017cc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Chaussures de running" class="w-full h-full object-cover">
+                        <span class="absolute top-2 right-2 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded">Nouveau</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg">Chaussures de running</h3>
+                        <div class="flex items-center mt-1">
+                            <div class="rating rating-sm">
+                                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked />
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(24)</span>
+                        </div>
+                        <div class="mt-2 flex justify-between items-center">
+                            <span class="font-bold text-lg">599 DH</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-full mt-3">Ajouter au panier</button>
+                    </div>
+                </div>
+                
+                <!-- Produit 3 -->
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-64 bg-gray-200 relative">
+                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Legging de sport" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg">Legging de sport femme</h3>
+                        <div class="flex items-center mt-1">
+                            <div class="rating rating-sm">
+                                <input type="radio" name="rating-3" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-3" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-3" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-3" class="mask mask-star-2 bg-orange-400" />
+                                <input type="radio" name="rating-3" class="mask mask-star-2 bg-orange-400" />
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(8)</span>
+                        </div>
+                        <div class="mt-2 flex justify-between items-center">
+                            <span class="font-bold text-lg">199 DH</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-full mt-3">Ajouter au panier</button>
+                    </div>
+                </div>
+                
+                <!-- Produit 4 -->
+                <div class="product-card bg-white rounded-xl shadow-md overflow-hidden">
+                    <div class="h-64 bg-gray-200 relative">
+                        <img src="https://images.unsplash.com/photo-1584735175097-7155397030bd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Sac de sport" class="w-full h-full object-cover">
+                        <span class="absolute top-2 right-2 bg-blue-500 text-white text-xs font-bold px-2 py-1 rounded">Populaire</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg">Sac de sport résistant</h3>
+                        <div class="flex items-center mt-1">
+                            <div class="rating rating-sm">
+                                <input type="radio" name="rating-4" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-4" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-4" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-4" class="mask mask-star-2 bg-orange-400" checked />
+                                <input type="radio" name="rating-4" class="mask mask-star-2 bg-orange-400" />
+                            </div>
+                            <span class="text-gray-500 text-sm ml-2">(17)</span>
+                        </div>
+                        <div class="mt-2 flex justify-between items-center">
+                            <span class="font-bold text-lg">349 DH</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm w-full mt-3">Ajouter au panier</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Réassurance -->
+    <section class="py-12 bg-primary text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-truck text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Livraison rapide sur Settat</h3>
+                    <p class="arabic-text">التوصيل للمنزل</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-money-bill-wave text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Paiement à la livraison</h3>
+                    <p class="arabic-text">الدفع عند الاستلام</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <i class="fas fa-shield-alt text-4xl mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Qualité garantie</h3>
+                    <p class="arabic-text">ضمان الجودة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À Propos -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="À Propos Ayman Sport" class="rounded-xl shadow-lg">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">À Propos de Nous</h2>
+                    <h3 class="text-xl font-semibold mb-4">Histoire</h3>
+                    <p class="mb-6 text-gray-700">Ayman Sport est une boutique spécialisée dans les équipements sportifs située à Settat. Depuis notre création, nous nous engageons à fournir aux athlètes de la région les meilleurs produits pour améliorer leurs performances et leur confort.</p>
+                    <h3 class="text-xl font-semibold mb-4">Notre Mission</h3>
+                    <p class="mb-6 text-gray-700">Offrir aux athlètes de Settat et de la région les équipements sportifs de la plus haute qualité, avec un service client exceptionnel et des prix compétitifs. Nous croyons que chaque personne mérite d'accéder à des produits qui l'aident à atteindre ses objectifs sportifs.</p>
+                    <div class="bg-white p-6 rounded-xl shadow-md">
+                        <h4 class="font-bold text-lg mb-3">Nouvelle Collection</h4>
+                        <p class="arabic-text mb-3">تشكيلة جديدة</p>
+                        <p>Découvrez notre dernière collection de vêtements et équipements sportifs conçus pour les athlètes modernes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Contact & Localisation</h2>
+            <div class="flex flex-col lg:flex-row gap-10">
+                <div class="lg:w-1/2">
+                    <div class="bg-white rounded-xl shadow-md p-8">
+                        <h3 class="text-2xl font-bold mb-6">Coordonnées</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-primary text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-bold">Adresse</h4>
+                                    <p>123 Avenue Mohammed V, Settat, Maroc</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone text-primary text-xl mt-1 mr-4"></i>
+                                <div>
+                                    <h4 class="font-bold">Téléphone</h4>
+                                    <p>+212 5 23 45 67 89</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start
